@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+.env
+.env.local
+.DS_Store
+phase1/data/
+# Allow scheme data for deployment (Railway needs this at runtime)
+!phase1/data/hdfc_schemes.json
+phase1/node_modules/

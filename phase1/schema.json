@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "HDFC Scheme Record",
+  "description": "One record per scheme. Use source_groww_url as the citation URL for every answer about this scheme.",
+  "type": "object",
+  "required": ["scheme_name", "source_groww_url", "last_scraped_at"],
+  "properties": {
+    "scheme_name": { "type": "string" },
+    "amc": { "type": "string" },
+    "category": { "type": "string" },
+    "sub_category": { "type": "string" },
+    "plan_type": { "enum": ["Direct", "Regular"] },
+    "option": { "enum": ["Growth", "IDCW"] },
+    "expense_ratio": { "type": "string" },
+    "exit_load": { "type": "string" },
+    "min_sip": { "type": "string" },
+    "min_lumpsum": { "type": "string" },
+    "lock_in": { "type": "string" },
+    "risk_level": { "type": "string" },
+    "benchmark": { "type": "string" },
+    "fund_manager": { "type": "string" },
+    "launch_date": { "type": "string" },
+    "official_scheme_url": { "type": "string" },
+    "factsheet_url": { "type": ["string", "null"] },
+    "statement_download_url": { "type": ["string", "null"] },
+    "capital_gains_statement_url": { "type": ["string", "null"] },
+    "source_groww_url": {
+      "type": "string",
+      "description": "Return this URL with every answer that uses data from this scheme."
+    },
+    "last_scraped_at": { "type": "string", "format": "date-time" }
+  }
+}

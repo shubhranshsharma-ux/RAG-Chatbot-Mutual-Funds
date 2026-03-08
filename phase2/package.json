@@ -1,0 +1,20 @@
+{
+  "name": "rag-mf-phase2",
+  "version": "1.0.0",
+  "description": "Phase 2: RAG pipeline with Groq API for answer generation",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "ask": "ts-node src/cli.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "groq-sdk": "^0.37.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  }
+}

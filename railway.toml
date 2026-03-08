@@ -1,0 +1,12 @@
+# Railway deployment for Phase 3 backend (run from repo root).
+# In Railway dashboard: leave Root Directory empty so this file is used.
+# Add variable: GROQ_API_KEY = your key
+
+[build]
+builder = "nixpacks"
+buildCommand = "npm run build:backend"
+
+[deploy]
+startCommand = "npm run start:backend"
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 10

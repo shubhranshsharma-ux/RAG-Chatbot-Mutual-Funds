@@ -1,0 +1,19 @@
+{
+  "name": "rag-mf-phase1",
+  "version": "1.0.0",
+  "description": "Phase 1: Data ingestion from Groww (Playwright scraper)",
+  "private": true,
+  "scripts": {
+    "scrape": "ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "rag-chatbot-mutual-funds",
+  "private": true,
+  "description": "RAG Chatbot for HDFC Mutual Funds – monorepo for Phase 1–5",
+  "scripts": {
+    "build:backend": "cd phase2 && npm ci && npm run build && cd ../phase3 && npm ci",
+    "start:backend": "node phase3/server.js",
+    "test:backend": "node scripts/test-backend.js",
+    "test:frontend": "node scripts/test-frontend.js"
+  }
+}

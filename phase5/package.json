@@ -1,0 +1,14 @@
+{
+  "name": "rag-mf-phase5",
+  "version": "1.0.0",
+  "description": "Phase 5: Daily 10:00 PM IST scheduler for Phase 1 data refresh",
+  "private": true,
+  "main": "scheduler.js",
+  "scripts": {
+    "start": "node scheduler.js",
+    "run-now": "node scheduler.js --run-now"
+  },
+  "dependencies": {
+    "node-cron": "^3.0.3"
+  }
+}
